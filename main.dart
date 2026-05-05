@@ -1,7 +1,8 @@
 import 'teilnehmer.dart';
 
+///Einstiegspunkt der Anwendung
 void main() {
-  
+  /// Teilnehmer mit allen Feldern
   final lena = Teilnehmer(
     vorname: 'Lena',
     nachname: 'Müller',
@@ -12,6 +13,7 @@ void main() {
     linkedinProfil: 'linkedin.com/in/lena-mueller',
   );
 
+  /// Teilnehmer mit nur Pflichtfeldern
   final marco = Teilnehmer(
     vorname: 'Marco',
     nachname: 'Schmidt',
@@ -19,6 +21,7 @@ void main() {
     kursname: 'Flutter & Dart Grundlagen',
   );
 
+  /// Teilnehmer der nicht mehr aktiv ist
   final max = Teilnehmer(
     vorname: 'Max',
     nachname: 'Mustermann',
@@ -29,6 +32,7 @@ void main() {
     abschlussnote: 2.3,
   );
 
+  ///gibt die Teilnehmer-Übersciht in der console aus
   print('\n=== Teilnehmer-Übersicht ===\n');
 
   for (final t in [lena, marco, max]) {
